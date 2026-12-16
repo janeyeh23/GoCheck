@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+@theme {
+  /* Earth-Tone Design Palette from Stitch */
+  --color-coal-black: #21211F;
+  --color-mocha-bark: #5C483C;
+  --color-caramel-ochre: #B4835A;
+  --color-dusty-latte: #96857D;
+  --color-linen-cream: #D8D0C6;
+
+  --color-success: #3A6B4C;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCECE1;
+  --color-on-success-container: #163823;
+
+  --color-warning: #A66A2E;
+  --color-on-warning: #080808;
+  --color-warning-container: #F7E6D4;
+  --color-on-warning-container: #4A2807;
+
+  --color-light-primary: #443227;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #5C483C;
+  --color-light-on-primary-container: #F5EAE4;
+
+  --color-light-secondary: #7F5530;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F6DFC9;
+  --color-light-on-secondary-container: #4A2807;
+
+  --color-light-tertiary: #2A373D;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #414E54;
+  --color-light-on-tertiary-container: #E2ECEF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-light-background: #FBF8F6;
+  --color-light-on-background: #21211F;
+  --color-light-surface: #FBF8F6;
+  --color-light-surface-dim: #EAD6CD;
+  --color-light-surface-bright: #FFFDFC;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6EFEA;
+  --color-light-surface-container: #EFE5DE;
+  --color-light-surface-container-high: #E7DBD2;
+  --color-light-surface-container-highest: #DFD1C6;
+  --color-light-on-surface: #21211F;
+  --color-light-surface-variant: #E6DCD5;
+  --color-light-on-surface-variant: #4F453F;
+  --color-light-outline: #81756E;
+  --color-light-outline-variant: #D8D0C6;
+  --color-light-inverse-surface: #3A2E28;
+  --color-light-inverse-on-surface: #FFEDE5;
+  --color-light-inverse-primary: #DDC1B1;
+
+  /* Border Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 28px;
+  --spacing-page-margin: 20px;
+
+  /* Typography */
+  --font-display: "Alata", "Noto Sans TC", sans-serif;
+  --font-headline: "Alata", "Noto Sans TC", sans-serif;
+  --font-title: "Instrument Sans", "Noto Sans TC", sans-serif;
+  --font-body: "Instrument Sans", "Noto Sans TC", sans-serif;
+  --font-label: "Instrument Sans", "Noto Sans TC", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.2px;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: 0px;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.2px;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0px;
+
+  /* Easing */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@utility duration-state-change {
+  transition-duration: 120ms;
+}
+
+@utility duration-surface-enter {
+  transition-duration: 240ms;
+}
+
+@utility duration-surface-exit {
+  transition-duration: 160ms;
+}
+
+/* Material Symbols Outlined baseline */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+/* Custom Checkbox Styling aligned to Stitch forms plugin */
+input[type="checkbox"].carry-checkbox,
+input[type="radio"].carry-radio {
+  accent-color: #443227;
+}
+
+@keyframes splashRiseFade {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.splash-enter {
+  animation: splashRiseFade 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.splash-subtitle-enter {
+  opacity: 0;
+  animation: splashRiseFade 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards;
+}
+
+.splash-exit {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-enter,
+  .splash-subtitle-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
